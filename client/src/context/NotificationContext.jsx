@@ -46,7 +46,7 @@ export const NotificationProvider = ({ children }) => {
     const socketUrl = (
       import.meta.env.VITE_SOCKET_URL ||
       (import.meta.env.PROD
-        ? 'https://learning-management-backend-ruia.onrender.com'
+        ? 'https://learning-management-system-ytf4.onrender.com'
         : window.location.origin)
     ).replace(/\/+$/, '');
     const socket = io(socketUrl, {

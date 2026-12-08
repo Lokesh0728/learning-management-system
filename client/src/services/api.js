@@ -3,7 +3,7 @@ import axios from 'axios';
 export const API_BASE_URL = (
   import.meta.env.VITE_API_URL ||
   (import.meta.env.PROD
-    ? 'https://learning-management-backend-ruia.onrender.com/api'
+    ? 'https://learning-management-system-ytf4.onrender.com/api'
     : '/api')
 ).replace(/\/+$/, '');
 
